@@ -126,7 +126,7 @@ function clearV8Cache(): Step {
   return {
     name: "Clear stale v8 build cache",
     shell: "bash",
-    run: "rm -rf target/*/build/v8-*",
+    run: "cargo clean --locked -p v8 --target ${{matrix.config.target}}",
   };
 }
 
