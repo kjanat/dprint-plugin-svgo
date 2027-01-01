@@ -26,7 +26,7 @@
     "css-tree": "npm:css-tree@^3.0.1/dist/csstree.esm",
     "css-what": "npm:css-what@^7.0.0",
     "csso": "npm:csso@^5.0.5/dist/csso.esm",
-    "dax": "jsr:@david/dax@^0.45",
+    "dax": "jsr:@david/dax@^0.50.0",
     "picocolors": "npm:picocolors@^1.1.1",
     "sax": "npm:sax@1.6.1",
     "semver": "jsr:@std/semver@^1.0.8",
