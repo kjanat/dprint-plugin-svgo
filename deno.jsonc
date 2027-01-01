@@ -28,7 +28,7 @@
     "csso": "npm:csso@^5.0.5/dist/csso.esm",
     "dax": "jsr:@david/dax@^0.45",
     "picocolors": "npm:picocolors@^1.1.1",
-    "sax": "npm:sax@1.6.1",
+    "sax": "npm:sax@1.8.1",
     "semver": "jsr:@std/semver@^1.0.8",
     "tsdown": "npm:tsdown@^0.21.9",
     "typescript-json-schema": "npm:typescript-json-schema@^0.67.1",
