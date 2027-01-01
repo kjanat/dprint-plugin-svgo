@@ -31,7 +31,7 @@
     "sax": "npm:sax@1.6.1",
     "semver": "jsr:@std/semver@^1.0.8",
     "tsdown": "npm:tsdown@^0.21.9",
-    "typescript-json-schema": "npm:typescript-json-schema@^0.67.1",
+    "typescript-json-schema": "npm:typescript-json-schema@^0.68.0",
     "yaml": "jsr:@eemeli/yaml@^2.8.2",
     "dprint/automation/hash.ts": "https://raw.githubusercontent.com/dprint/automation/0.10.3/hash.ts",
     "dprint/automation/mod.ts": "https://raw.githubusercontent.com/dprint/automation/0.10.3/mod.ts",
